@@ -3,13 +3,13 @@
 # Hi 👋, I'm Antaryami Sahu
 ### Full Stack Developer & Backend Systems Engineer
 
-<p align="center">
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=1000&color=38BDF8&width=500&lines=Full+Stack+Developer;Node.js+%26+Python+Engineer;Scalable+API+Architect;Global+Rank+10%2C769+@+CodeVita" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=1000&color=38BDF8&width=500&lines=Full+Stack+Developer;Node.js+%26+Python+Engineer;Scalable+API+Architect;Real-Time+WebRTC+Builder;Global+Rank+10%2C769+%40+CodeVita" alt="Typing SVG" style="display:block; margin:0 auto;" />
   </a>
-</p>
+</div>
 
-**Full-stack engineer specializing in scalable Node.js/FastAPI backends and high-performance React applications that automate workflows and drive 40% efficiency gains.**
+**Full-stack engineer specializing in scalable Node.js/FastAPI backends, real-time systems, and high-performance React applications that automate workflows and drive 40% efficiency gains.**
 
 [Portfolio](https://antaryami-portfolio.netlify.app) • [LinkedIn](https://www.linkedin.com/in/antaryamisahu8156/) • [Email](mailto:antaryamibabu1234@gmail.com)
 
@@ -20,7 +20,7 @@
 ## 📌 About Me
 
 - **Engineering Graduate**: B.Tech in Computer Science from NIST University (*CGPA: 8.59/10*).
-- **Core Focus**: Designing RESTful microservices, optimizing database queries (MongoDB/MySQL), and engineering real-time data flow pipelines.
+- **Core Focus**: Designing RESTful microservices, building real-time apps with WebRTC/Socket.IO, optimizing database queries (MongoDB/MySQL), and engineering live data pipelines.
 - 🎯 **Career Goal**: Seeking a **Full Stack Developer** role to architect scalable web systems and deliver immediate business impact within high-growth teams.
 
 ---
@@ -51,10 +51,13 @@
 <p>
   <img src="https://img.shields.io/badge/MongoDB-333?style=flat-square&logo=mongodb&logoColor=47A248"/>
   <img src="https://img.shields.io/badge/MySQL-333?style=flat-square&logo=mysql&logoColor=4479A1"/>
-  <img src="https://img.shields.io/badge/REST_APIs-333?style=flat-square&logo=fastapi&logoColor=009688"/>
+  <img src="https://img.shields.io/badge/Socket.IO-333?style=flat-square&logo=socketdotio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WebRTC-333?style=flat-square&logo=webrtc&logoColor=white"/>
   <br>
   <img src="https://img.shields.io/badge/Git-333?style=flat-square&logo=git&logoColor=F05032"/>
   <img src="https://img.shields.io/badge/GitHub-333?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-333?style=flat-square&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Render-333?style=flat-square&logo=render&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-333?style=flat-square&logo=linux&logoColor=FCC624"/>
   <img src="https://img.shields.io/badge/Postman-333?style=flat-square&logo=postman&logoColor=FF6C37"/>
 </p>
@@ -66,6 +69,17 @@
 ---
 
 ## 🚀 Featured Production Projects
+
+### 🔹 [DuoCall — 1:1 Real-Time Video Calling App](https://vite-project-bay-gamma.vercel.app/)
+**A one-to-one video calling app where users create a room, share an invite link, and connect directly.**
+
+- **Tech Stack:** React (Vite), Node.js, Express, Socket.IO, WebRTC, MongoDB Atlas, Vercel, Render
+- **Key Impact:** Built real-time peer-to-peer video using WebRTC, with Socket.IO handling offer/answer/ICE signaling and MongoDB storing meetings, participants, and chat history.
+- **Key Impact:** Handled call stability and edge cases — 2-participant room cap, room-ended blocking, disconnect cleanup (peer-left), camera/mic permission fallbacks, and 720p media tuning with bitrate cap, maintain-framerate, and STUN/TURN fallback.
+- **Key Impact:** Added in-call real-time chat with saved history and a responsive dark-themed UI with mic, camera, leave, and host end-call controls.
+- 🔗 **Live:** [vite-project-bay-gamma.vercel.app](https://vite-project-bay-gamma.vercel.app/) • **Code:** [video-call-app](https://github.com/Antaryami-044/video-call-app)
+
+---
 
 ### 🔹 [Paste App — Real-Time Collaborative Snippet Platform](https://github.com/Antaryami-044/React-paste-app)
 **A secure full-stack web application designed for creating, sharing, and managing code snippets with zero data latency.**
